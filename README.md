@@ -1,77 +1,68 @@
 # 🌎 Supply Chain Digital Twin (SCDT): Enterprise Edition
 
-> **High-Fidelity Agent-Based Simulation for Global Logistics & Resilience Analytics.**
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![Mesa 3.3](https://img.shields.io/badge/Mesa-3.3-orange.svg)](https://mesa.readthedocs.io/)
 
-The **Supply Chain Digital Twin (SCDT)** is a professional-grade simulation platform designed to model, analyze, and optimize complex global supply chains. Built with Python, Mesa 3.3, and Streamlit, it provides a real-time 3D environment to simulate disruptions, financial performance, and logistical strategies.
-
----
-
-## 🚀 Core Features
-
-### 🔹 Global Agent-Based Engine
-*   **Intelligent Nodes**: Advanced modeling of Suppliers, Factories, and Warehouses with localized production rates and storage limits.
-*   **Dynamic Logistics**: Real-time carriers moving across a 3D global map using geodesic coordinates.
-*   **Multimodal Transport**: Toggle between **Air (Express)** and **Sea (Economy)** to optimize the trade-off between speed and cost.
-
-### 🧪 Resilience & Chaos Engineering
-*   **Stress Testing**: Manually block/unblock nodes to simulate port strikes, factory failures, or geopolitical crises.
-*   **Chaos Engine (IA)**: An automated disruption engine that triggers random external events to test the "antifragility" of your network.
-*   **Impact Reporting**: Automated generation of commercial reports detailing units lost and financial impact.
-
-### 💰 Financial Intelligence
-*   **Real-time P&L**: Live tracking of Revenue, Transport Costs, and Holding Costs.
-*   **Net Profit Analytics**: Visualization of margins to identify inefficiencies in the supply chain.
-
-### 🏗️ Network Designer
-*   **Dynamic Customization**: Add new nodes anywhere in the world via the interactive UI.
-*   **Scenario Management**: Reset and redesign networks from scratch to compare "What-If" scenarios.
+[English](#english) | [Español](#español)
 
 ---
 
-## 🛠️ Technology Stack
-*   **Core**: Python 3.10+
-*   **Simulation**: [Mesa 3.3](https://mesa.readthedocs.io/) (Agent-Based Modeling)
-*   **UI/Frontend**: [Streamlit](https://streamlit.io/)
-*   **3D Geospatial**: [Pydeck](https://pydeck.gl/)
-*   **Data Science**: Pandas, NumPy, Plotly
+## English
+
+### 🚀 Overview
+The **Supply Chain Digital Twin (SCDT)** is a high-fidelity simulation platform designed for global logistics optimization and resilience analytics. It leverages **Agent-Based Modeling (ABM)** to create a dynamic, interactive replica of global supply chains, allowing executives and logistics managers to perform advanced "What-If" analysis.
+
+### 💎 Key Features
+*   **Global Agent-Based Engine**: Real-time modeling of Suppliers, Factories, and Warehouses across 3D geospatial maps.
+*   **Chaos Engine (AI-Driven)**: Automated disruption generator to stress-test network anti-fragility.
+*   **Financial P&L Dashboard**: Live tracking of Revenue, Transport Costs (Air vs. Sea), and Holding Costs.
+*   **Network Designer**: Full autogestion capability to add, remove, and redesign supply chain nodes dynamically.
+*   **Resilience Reporting**: Automated impact analysis for business continuity planning.
+
+### 🛠️ Tech Stack
+*   **Engine**: Mesa 3.3 (ABM Framework)
+*   **Frontend**: Streamlit
+*   **Maps**: Pydeck (High-performance GL-based visualization)
+*   **Analysis**: Pandas, Plotly
+
+### 📦 Quick Start
+```bash
+git clone https://github.com/nredondo26/supply-chain-digital-twin.git
+cd supply-chain-digital-twin
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+streamlit run src/visualization/dashboard.py
+```
 
 ---
 
-## 📦 Installation & Setup
+## Español
 
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/nredondo26/supply-chain-digital-twin.git
-   cd supply-chain-digital-twin
-   ```
+### 🚀 Visión General
+El **Gemelo Digital de Cadena de Suministro (SCDT)** es una plataforma de simulación de alta fidelidad diseñada para la optimización logística global y el análisis de resiliencia. Utiliza **Modelado Basado en Agentes (ABM)** para crear una réplica dinámica e interactiva de las cadenas de suministro mundiales, permitiendo realizar análisis avanzados de escenarios.
 
-2. **Create virtual environment**:
-   ```bash
-   python -m venv .venv
-   source .venv/bin/activate  # In Windows: .venv\Scripts\activate
-   ```
+### 💎 Características Principales
+*   **Motor Global Basado en Agentes**: Modelado en tiempo real de Proveedores, Fábricas y Almacenes sobre mapas geoespaciales 3D.
+*   **Chaos Engine (IA)**: Generador automatizado de disrupciones para poner a prueba la anti-fragilidad de la red.
+*   **Dashboard Financiero (P&L)**: Seguimiento en vivo de Ingresos, Costos de Transporte (Aire vs. Mar) y Costos de Almacenamiento.
+*   **Diseñador de Red**: Capacidad total de autogestión para añadir, eliminar y rediseñar nodos dinámicamente.
+*   **Reportes de Resiliencia**: Análisis de impacto automatizado para la planificación de la continuidad del negocio.
 
-3. **Install dependencies**:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-4. **Launch the platform**:
-   ```bash
-   streamlit run src/visualization/dashboard.py
-   ```
+### 🛠️ Tecnologías
+*   **Motor**: Mesa 3.3 (Framework ABM)
+*   **Interfaz**: Streamlit
+*   **Mapas**: Pydeck (Visualización 3D de alto rendimiento)
+*   **Análisis**: Pandas, Plotly
 
 ---
 
-## 💼 Business Use Cases
-*   **Risk Management**: Quantify the dollar impact of a potential port closure.
-*   **Logistics Optimization**: Compare the ROI of switching from sea to air for critical components.
-*   **Infrastructure Planning**: Simulate the impact of opening a new distribution center in a specific region.
+## 💼 Business Inquiries / Contacto Comercial
+This project is available for commercial consulting, customization, and enterprise deployment.
+Este proyecto está disponible para consultoría comercial, personalización y despliegue empresarial.
+
+**Developed by / Desarrollado por: [Nelson Redondo](https://github.com/nredondo26)**
 
 ---
-
-## 📄 License
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
-
----
-**Developed by [Nelson Redondo](https://github.com/nredondo26) - 2026**
+© 2026 Nelson Redondo. Licensed under MIT.
