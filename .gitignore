@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+data/resilience_report.txt
+debug_mesa.py
+tests/test_comprehensive.py
+node_modules/
+.DS_Store
